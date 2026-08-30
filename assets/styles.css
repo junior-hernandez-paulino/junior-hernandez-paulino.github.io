@@ -4,7 +4,7 @@
   --ink-soft: #121216;
   --panel: #17171c;
   --crimson: #a51c30;
-  --crimson-bright: #cf3049;
+  --crimson-bright: #e05269;
   --ivory: #f4efe6;
   --muted: #c7bfb4;
   --line: rgba(244, 239, 230, 0.14);
@@ -51,6 +51,7 @@ h1 { max-width: 15ch; margin: 0; font-size: clamp(2.8rem, 7vw, 5.75rem); letter-
 h2 { margin: 0 0 1rem; font-size: clamp(2rem, 4vw, 3.35rem); letter-spacing: -.035em; }
 h3 { margin: 0 0 .7rem; font-size: 1.35rem; }
 .lede { max-width: 64ch; margin: 1.45rem 0 0; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); }
+.hero-role { max-width: 56ch; margin: 1rem 0 0; color: var(--ivory); font-weight: 750; letter-spacing: .015em; }
 .profile-portrait { position: relative; width: min(100%, 330px); margin: 0 auto; padding: .65rem; border: 1px solid var(--line); border-radius: 24px; background: linear-gradient(145deg, rgba(255,255,255,.07), rgba(165,28,48,.08)); box-shadow: var(--shadow); }
 .profile-portrait > img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 18px; }
 .profile-portrait::before { content: ""; position: absolute; inset: -1.25rem; z-index: -1; border: 1px solid rgba(165,28,48,.32); border-radius: 32px; transform: rotate(4deg); }
@@ -81,6 +82,12 @@ h3 { margin: 0 0 .7rem; font-size: 1.35rem; }
 .proof-strip div { display: flex; min-height: 130px; flex-direction: column; justify-content: center; padding: 1.25rem; background: var(--ink-soft); }
 .proof-strip strong { font-family: Georgia, "Times New Roman", serif; color: var(--ivory); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1; }
 .proof-strip span { margin-top: .55rem; color: var(--muted); font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; }
+.proof-note { max-width: 88ch; margin: 1rem 0 0; color: var(--muted); font-size: .78rem; }
+.identity-section { background: linear-gradient(120deg, rgba(165,28,48,.075), transparent 56%); }
+.profile-facts { display: grid; gap: 1px; overflow: hidden; margin: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--line); box-shadow: var(--shadow); }
+.profile-facts div { display: grid; grid-template-columns: minmax(105px,.32fr) 1fr; gap: 1rem; padding: 1rem 1.15rem; background: var(--ink-soft); }
+.profile-facts dt { color: var(--ivory); font-weight: 800; }
+.profile-facts dd { margin: 0; color: var(--muted); }
 .experience-list { display: grid; gap: 1rem; }
 .role-card { padding: clamp(1.35rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(135deg, rgba(255,255,255,.04), rgba(255,255,255,.015)); box-shadow: var(--shadow); }
 .role-card h2 { max-width: 20ch; margin-bottom: .4rem; font-size: clamp(1.65rem, 3vw, 2.55rem); }
@@ -158,6 +165,7 @@ h3 { margin: 0 0 .7rem; font-size: 1.35rem; }
   .strategy-grid { grid-template-columns: 1fr; }
   .asset-summary { grid-template-columns: 1fr; }
   .asset-metric { padding-right: 0; padding-bottom: 1.2rem; border-right: 0; border-bottom: 1px solid var(--line); }
+  .profile-facts div { grid-template-columns: 1fr; gap: .25rem; }
 }
 
 @media (max-width: 620px) {
