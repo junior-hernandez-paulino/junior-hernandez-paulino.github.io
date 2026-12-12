@@ -6,7 +6,7 @@ The public site preserves the original HTML addresses, search verification and P
 
 ## Local preview and publishing
 
-Serve the root with a static server such as `python -m http.server 8872 --bind 127.0.0.1`. Open http://127.0.0.1:8872/. GitHub Pages serves main from the repository root with no build step. Review page links, phone navigation, HTML metadata and sitemap.xml before publishing changes. The personal sitemap covers only the ten professional pages on this host. The company maintains its own sitemap and search property at noirshieldgroup.company.
+Serve the root with a static server such as `python -m http.server 8872 --bind 127.0.0.1`. Open http://127.0.0.1:8872/. GitHub Pages serves main from the repository root with no build step. Review page links, phone navigation, HTML metadata and sitemap.xml before publishing changes. Keep sitemap.xml and its plain-text fallback sitemap.txt in sync. Both cover only the ten professional pages on this host. The company maintains its own sitemap and search property at noirshieldgroup.company.
 
 ## Content
 
