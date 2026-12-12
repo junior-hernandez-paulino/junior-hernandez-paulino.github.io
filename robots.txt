@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://junior-hernandez-paulino.github.io/sitemap.xml
+Sitemap: https://junior-hernandez-paulino.github.io/noirshield-group/sitemap.xml

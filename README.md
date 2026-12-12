@@ -1,34 +1,17 @@
-# Junior Hernandez Paulino — Professional Website
+# Junior Hernandez Paulino
 
-Privacy-first professional website published at [junior-hernandez-paulino.github.io](https://junior-hernandez-paulino.github.io/). It presents Junior Hernandez Paulino's experience across P&amp;C actuarial work, AI model evaluation, economics, quantitative research, finance, and the NoirShield operating platform.
+[Professional website](https://junior-hernandez-paulino.github.io/) · [NoirShield Group](https://junior-hernandez-paulino.github.io/noirshield-group/)
 
-## Public architecture
+The public site preserves the original HTML addresses, search verification and Person identifier. The professional profile, independent tax practice, credentials and research remain on this site. The ventures page introduces the founder’s perspective and links to the separate corporate publication.
 
-- Static HTML and CSS with minimal JavaScript
-- Unique page titles, descriptions, canonical URLs, and Open Graph metadata
-- `Person` and `ProfilePage` structured data with consistent public-profile links
-- Crawlable `robots.txt` and `sitemap.xml`
-- Responsive navigation, accessible focus states, image alt text, and reduced-motion support
-- No analytics, advertising pixels, cookies, remote fonts, or unnecessary third-party scripts
+## Local preview and publishing
 
-## Privacy boundary
+Serve the root with a static server such as `python -m http.server 8872 --bind 127.0.0.1`. Open http://127.0.0.1:8872/. GitHub Pages serves main from the repository root with no build step. Review page links, phone navigation, HTML metadata and sitemap.xml before publishing changes. The root robots.txt also identifies the company sitemap while it shares the GitHub host.
 
-The public site intentionally excludes street addresses, telephone numbers, family information, EINs, private financial records, exact property locations, and credential identifiers. Professional contact is routed through public profile links until a dedicated public email address is approved.
+## Content
 
-## Local preview
+Company figures are dated estimates of gross property value. Keep the date and limitations next to the amount. Do not include personal contact details, client documents, tax identifiers, property addresses or unverified credentials. The tax practice is independent of NoirShield Group. StarDaycare remains subject to approvals. Public introductions go through professional profiles.
 
-Serve this directory with any static HTTP server and open `index.html` through the server URL.
+## Accessibility and assets
 
-## Publishing and backup
-
-- The production source is the repository's `main` branch.
-- GitHub Pages publishes from the repository root over HTTPS.
-- The site is dependency-free: the HTML files, `assets` folder, root-level icons, `robots.txt`, `sitemap.xml`, `.nojekyll`, and `404.html` can be uploaded together to any static web host.
-- Keep the canonical URLs unchanged while this GitHub Pages address remains the public home; changing hosts or URLs can temporarily disrupt search visibility.
-
-## Search identity
-
-- The homepage uses the exact public name, concise title and description, a stable favicon, and `WebSite` plus `Person` structured data.
-- The About page uses `ProfilePage` plus `Person` structured data tied to the same LinkedIn, GitHub, and Handshake profiles.
-- Financial language distinguishes the approximately $1.35 million estimated gross associated real-estate asset base from personal net worth or company equity.
-- After material changes, validate the live pages, submit `sitemap.xml`, and request indexing for the homepage, About page, and NoirShield Group page in Google Search Console.
+The site includes keyboard navigation, skip links, reduced motion, local fonts and responsive layouts. No analytics, tracking cookies, uploads, advertising or third-party scripts are needed. The licenses for Newsreader and DM Sans are included in assets/fonts.
